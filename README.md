@@ -7,7 +7,7 @@ Projekt analityczny zrealizowany w ramach kursu **Analityk Danych & AI (Future C
 * **Power BI:** modelowanie danych, miary i logika biznesowa (DAX), raportowanie i wizualizacja sprzedaży
 * **Kontrola jakości danych (Data Quality):** identyfikacja braków powiązań, anomalii i ryzyk biznesowych w danych źródłowych
 
-## 📂 Pliki w repozytorium
+##  Pliki w repozytorium
 * `clients.sql` – zapytanie sprawdzające bazę klientów
 * `product_category.sql` – zestawienie kategorii produktów występujących w sprzedaży
 * `top_1.sql` – identyfikacja największego zamówienia pod względem wartości
